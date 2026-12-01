@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/README.md
+!/BetterStaff/
+!/BetterStaff/info.ini
+!/BetterStaff/icon.png
+!/BetterStaff/Settings/
+!/BetterStaff/Settings/PlayerLevel.tab
+!/artwork/
+!/artwork/icon.svg
+!/docs/
+!/docs/balance-model.md
+!/scripts/
+!/scripts/*.py
